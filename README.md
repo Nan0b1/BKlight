@@ -6,6 +6,13 @@ This BK item follows the linup whith a lot of cuteness and with a hackclub attac
 ## Features
 This smart light is your 24/7 bedroom companion. The lights will be interactive with touch sensors, environment sensors and even with your tuya smart home! *(Not developped for the moment)*
 
+Features:
+ - Pet him
+ - Sleep at the same time as him lowering the brightness to the bare minimum
+ - Set up a smooth sunset
+ - He interacts depening on the room temperature via [Tuya](https://tuya.com/) and the 7 thermometers I have
+ - Change his color theme
+
 ## Components
 | Object | Quantity |
 |--------|----------|

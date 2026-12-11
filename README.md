@@ -1,16 +1,14 @@
 # BKlight
 An interactive lamp bedroom companion!
 
-This BK item follows the linup whith a lot of cuteness and with a hackclub attached to it. It was Stardance, now it's the [Phantom one](https://phantom.hackclub.com/)!
-
 ## Features
-This smart light is your 24/7 bedroom companion. The lights will be interactive with touch sensors, environment sensors and even with your tuya smart home! *(Not developped for the moment)*
+This smart light is your 24/7 bedroom companion. The lights will be interactive with touch sensors, environment sensors and even with your [tuya smart home](https://tuya.com/)! *(Not developped for the moment)*
 
-Features:
+### Features list:
  - Pet him
  - Sleep at the same time as him lowering the brightness to the bare minimum
  - Set up a smooth sunset
- - He interacts depening on the room temperature via [Tuya](https://tuya.com/) and the 7 thermometers I have
+ - He interacts depening on the room temperature via the [Tuya's](https://tuya.com/) temperature sensors
  - Change his color theme
 
 ## Components
@@ -28,5 +26,5 @@ Design: Started the 7th of December 2026: work in progress!
 Code / smart integrations: Not for the moment
 
 ## Mentions + NO AI
-Thanks to hackclub.com for hosting all of the clubs
+*This BK item follows the BK linup: lot of cuteness and this is created for a hackclub. It was [Stardance](https://stardance.hackclub.com/home) for the others projects, now it's the [Phantom one](https://phantom.hackclub.com/)!*
 This project is AI free and will keep being it, since the start and until the end of times (I hope I will not lie as facebook did :p )
